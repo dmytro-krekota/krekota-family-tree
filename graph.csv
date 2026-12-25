@@ -1,0 +1,148 @@
+﻿id,name_uk,name_en,line,born,died,place,parents,spouses,children,status,sources
+P-0001,Крекота Д.,Krekota D.,family,,,,P-0004;P-0005,P-0002,,probable,
+P-0002,Крекота В.,Krekota V.,family,,,,,P-0001,,probable,
+P-0003,Крекота С.,Krekota S.,family,,,,P-0004;P-0005,,,probable,
+P-0004,Крекота Ю.,Krekota Y.,family,,,,P-0007;P-0008,P-0005,P-0001;P-0003,possible,
+P-0005,Крекота С.,Krekota S.,family,,,,P-0009;P-0010,P-0004,P-0001;P-0003,possible,
+P-0006,Чорноконь Н.,Chornokon N.,family,,,,P-0009;P-0010,,,possible,
+P-0007,Крекота Йосип Миколайович,Krekota Yosyp Mykolaiovych,Krekota,11.09.1924,,"Стерв’яжик, двір № 9",P-0078;P-0079,P-0008,P-0004;P-0056,proven,A-0015;A-0001;A-0040;A-0043
+P-0008,Крекота (Загранична) Ніна Єгорівна,Krekota (Zahranychna) Nina Yehorivna,Zahranychnyi,,,"с. Калинівка, Миколаївська обл. (жила)",P-0057;P-0058,P-0007,P-0004;P-0056,possible,A-0001;A-0015
+P-0009,Власенко В.,Vlasenko V.,Vlasenko,,,,P-0012;P-0013,P-0010,P-0005;P-0006,possible,
+P-0010,Власенко В.,Vlasenko V.,Taraniuk-Marushchak,,,,P-0014;P-0015,P-0009,P-0005;P-0006,possible,
+P-0011,Таранюк В.,Taraniuk V.,Taraniuk-Marushchak,,,,P-0014;P-0015,,,possible,
+P-0012,Власенко Матвій Харлампійович,Vlasenko Matvii Kharlampiiovych,Vlasenko,29.11.1912,23.05.1974,с. Ганнівка,P-0016;P-0017,P-0013,P-0009,possible,A-0001;A-0005;A-0006;A-0011
+P-0013,Власенко (Головань) Раїса Сергіївна,Vlasenko (Holovan) Raisa Serhiivna,Vlasenko,07.01.1924 (схема) / 08.01.1924 (рукопис) / 08.01.1925 (анкета 1945 р.),,с. Ганнівка,P-0018;P-0019,P-0012,P-0009,proven,A-0001;A-0004;A-0005;A-0015;A-0075;A-0076;A-0078;A-0079
+P-0014,Таранюк Михайло Васильович,Taraniuk Mykhailo Vasylovych,Taraniuk-Marushchak,25.02.1923 (схема) / 25.01.1923 (рукопис),20.10.1996,с. Підвисоке,P-0020;P-0021,P-0015,P-0010;P-0011,possible,A-0001;A-0002
+P-0015,Таранюк (Марущак) Марія Калениківна,Taraniuk (Marushchak) Mariia Kalenykivna,Taraniuk-Marushchak,25.10.1925,,с. Куца Балка (?) Вільшанського р-ну,P-0022;P-0023,P-0014,P-0010;P-0011,possible,A-0001;A-0002;A-0003
+P-0016,Власенко Харлампій Петрович,Vlasenko Kharlampii Petrovych,Vlasenko,1892 (рукопис),1918,с. Ганнівка,P-0024,P-0017,P-0012;P-0036,possible,A-0001;A-0006
+P-0017,Власенко/Кузьменко (Бершадська) Євдокія Миколаївна,Vlasenko/Kuzmenko (Bershadska) Yevdokiia Mykolaivna,Vlasenko,17.02.1892 (схема) / 14.03.1892 (рукопис),07.09.1968,с. Ганнівка,P-0025;P-0026,P-0016;P-0037,P-0012;P-0036;P-0038;P-0039;P-0040;P-0041;P-0042,possible,A-0001;A-0005;A-0006
+P-0018,Чайковський-Головань Сергій Венедиктович,Chaikovskyi-Holovan Serhii Venedyktovych,Vlasenko,1895,1981,с. Ганнівка,P-0027;P-0028,P-0019,P-0013;P-0043;P-0044;P-0045;P-0046;P-0047;P-0048,possible,A-0001;A-0004;A-0005;A-0078
+P-0019,Головань (Кузьменко) Параска Григорівна,Holovan (Kuzmenko) Paraska Hryhorivna,Vlasenko,20.10.1896 (схема) / 1895 (рукопис),19.04.1971,с. Ганнівка,P-0029;P-0030,P-0018,P-0013;P-0043;P-0044;P-0045;P-0046;P-0047;P-0048,possible,A-0001;A-0004;A-0005;A-0078
+P-0020,Таранюк Василь Гурійович,Taraniuk Vasyl Huriiovych,Taraniuk-Marushchak,1886 (схема) / 1898 (рукопис),1976,с. Підвисоке,,P-0021,P-0014;P-0049;P-0050,possible,A-0001;A-0002
+P-0021,Таранюк (Баланівська) Агафія Якимівна,Taraniuk (Balanivska) Ahafiia Yakymivna,Taraniuk-Marushchak,1886 (схема) / 1898 (рукопис),1976,с. Підвисоке,,P-0020,P-0014;P-0049;P-0050,possible,A-0001;A-0002;A-0011
+P-0022,Марущак Каленик Силович,Marushchak Kalenyk Sylovych,Taraniuk-Marushchak,"23.07.1886 за ст. ст. (імовірно, за метричним записом) / 1889 (схема)",1975,"с. Підгір’я (Подгур’є), парафія; за метричним записом 1886 р.",P-0031;P-0137,P-0023,P-0015;P-0051;P-0052,possible,A-0001;A-0002;A-0003;A-0058
+P-0023,Марущак (Гірнік) Марфа Миколаївна,Marushchak (Hirnik) Marfa Mykolaivna,Taraniuk-Marushchak,1905 (схема) / 1902 (рукопис),1983,,P-0032;P-0033,P-0022,P-0015;P-0051;P-0052,possible,A-0001;A-0002;A-0003;A-0060;A-0061
+P-0024,Власенко Петро Максимович,Vlasenko Petro Maksymovych,Vlasenko,,,с. Ганнівка,,,P-0016,possible,A-0001;A-0011
+P-0025,Бершадський Микола,Bershadskyi Mykola,Vlasenko,,,с. Ганнівка,,P-0026,P-0017,possible,A-0001;A-0006
+P-0026,Бершадська Устина Карпівна,Bershadska Ustyna Karpivna,Vlasenko,,,с. Ганнівка,,P-0025,P-0017,possible,A-0001;A-0006
+P-0027,Чайковський (ім’я невідоме),Chaikovskyi (given name unknown),Vlasenko,,,,,P-0028,P-0018,possible,A-0001;A-0004;A-0005
+P-0028,Головань Ганна,Holovan Hanna,Vlasenko,близько 1875 (?),1898 (?),,P-0034;P-0035,P-0027,P-0018,possible,A-0001;A-0004;A-0005
+P-0029,Кузьменко Григорій Олексійович,Kuzmenko Hryhorii Oleksiiovych,Vlasenko,1860,1905,с. Ганнівка,,P-0030,P-0019,possible,A-0001;A-0004;A-0005
+P-0030,Кузьменко (Лисенко) Хима Тимофіївна,Kuzmenko (Lysenko) Khyma Tymofiivna,Vlasenko,1861,,с. Ганнівка,,P-0029,P-0019,possible,A-0001;A-0004;A-0005
+P-0031,Марущак Сил Григорович,Marushchak Syl Hryhorovych,Taraniuk-Marushchak,"01.08.1850 (імовірно, за метричним записом)",,с. Брилівка Таращанського повіту Київської губернії,P-0138;P-0140,P-0137,P-0022,possible,A-0001;A-0063;A-0064;A-0059;A-0058
+P-0032,Гірнік Микола,Hirnik Mykola,Taraniuk-Marushchak,,,,,P-0033,P-0023;P-0053;P-0054,possible,A-0001;A-0003;A-0060;A-0061
+P-0033,Марфа (дружина Миколи),Marfa (wife of Mykola),Taraniuk-Marushchak,,1917,,,P-0032,P-0023;P-0053;P-0054,possible,A-0003
+P-0034,Головань Венедикт,Holovan Venedykt,Vlasenko,близько 1835 (?),,,,P-0035,P-0028,possible,A-0001;A-0004;A-0005
+P-0035,Катерина (дружина Венедикта Голованя?),Kateryna (wife of Venedykt Holovan?),Vlasenko,,,,,P-0034,P-0028,possible,A-0001
+P-0056,Баранець Л.,Baranets L.,family,,,,P-0007;P-0008,,,possible,
+P-0057,Загранична Марія Аврамівна,Zahranychna Mariia Avramivna,Zahranychnyi,,,"с. Калинівка, Миколаївська обл. (жила)",P-0149,P-0058,P-0008,possible,A-0015
+P-0058,Заграничний Єгор Васильович,Zahranychnyi Yehor Vasylovych,Zahranychnyi,,,"с. Калинівка, Миколаївська обл. (жив)",P-0148,P-0057,P-0008,possible,A-0015
+P-0036,Власенко Андрій Харлампійович,Vlasenko Andrii Kharlampiiovych,Vlasenko,,,,P-0016;P-0017,,,possible,A-0005;A-0006
+P-0037,Кузьменко Клим Кузьмович,Kuzmenko Klym Kuzmovych,Vlasenko,1892,1933,с. Ганнівка,,P-0017,P-0038;P-0039;P-0040;P-0041;P-0042,possible,A-0005;A-0006
+P-0038,Кузьменко Андрій Климович (старший),Kuzmenko Andrii Klymovych (the elder),Vlasenko,1919,1925 (?),,P-0017;P-0037,,,possible,A-0006
+P-0039,Кузьменко Ганна Климівна,Kuzmenko Hanna Klymivna,Vlasenko,22.04.1922,,,P-0017;P-0037,,,possible,A-0005;A-0006
+P-0040,Кузьменко Андрій Климович (молодший),Kuzmenko Andrii Klymovych (the younger),Vlasenko,1930,1933,,P-0017;P-0037,,,possible,A-0005;A-0006
+P-0041,Кузьменко Микола Климович,Kuzmenko Mykola Klymovych,Vlasenko,1931,1933,,P-0017;P-0037,,,possible,A-0006
+P-0042,Кузьменко Марія Климівна,Kuzmenko Mariia Klymivna,Vlasenko,1931,1933,,P-0017;P-0037,,,possible,A-0006
+P-0043,Головань Дмитро Сергійович,Holovan Dmytro Serhiiovych,Vlasenko,01.10.1920,пропав безвісти,,P-0018;P-0019,,,possible,A-0004;A-0005;A-0078
+P-0044,Головань Григорій Сергійович,Holovan Hryhorii Serhiiovych,Vlasenko,1926,1987,,P-0018;P-0019,,,possible,A-0004;A-0005;A-0078
+P-0045,Головань Марія Сергіївна,Holovan Mariia Serhiivna,Vlasenko,1927,,,P-0018;P-0019,,,possible,A-0004;A-0005;A-0078
+P-0046,Головань Борис Сергійович,Holovan Borys Serhiiovych,Vlasenko,1930,1994,,P-0018;P-0019,,,possible,A-0004;A-0005;A-0078
+P-0047,Головань Галина Сергіївна,Holovan Halyna Serhiivna,Vlasenko,1937,,,P-0018;P-0019,,,possible,A-0004;A-0005;A-0078
+P-0048,Головань Олександр Сергійович,Holovan Oleksandr Serhiiovych,Vlasenko,1940,,,P-0018;P-0019,,,possible,A-0004;A-0005
+P-0049,Таранюк Таїсія Василівна,Taraniuk Taisiia Vasylivna,Taraniuk-Marushchak,1925,,,P-0020;P-0021,,,possible,A-0002
+P-0050,Таранюк Галина Василівна,Taraniuk Halyna Vasylivna,Taraniuk-Marushchak,1932,,,P-0020;P-0021,,,possible,A-0002
+P-0051,Марущак Дмитрій Каленикович,Marushchak Dmytrii Kalenykovych,Taraniuk-Marushchak,1923,1994,,P-0022;P-0023,,,possible,A-0002;A-0003
+P-0052,Марущак Гелій Каленикович,Marushchak Helii Kalenykovych,Taraniuk-Marushchak,1929,,,P-0022;P-0023,,,possible,A-0003;A-0004
+P-0053,Михайло Миколайович (брат Марфи),Mykhailo Mykolaiovych (brother of Marfa),Taraniuk-Marushchak,1909 (?),1989 (?),,P-0032;P-0033,,,possible,A-0003
+P-0054,Ганна Миколаївна (сестра Марфи),Hanna Mykolaivna (sister of Marfa),Taraniuk-Marushchak,1917,1995,,P-0032;P-0033,,,possible,A-0003
+P-0059,Крекота Теодор (Стерв’яжик),Krekota Teodor (of Stervyazhyk),Krekota,близько 1818,04.06.1896,"Стерв’яжик, двір № 5",P-0076;P-0077,P-0060,P-0061;P-0063;P-0066,probable,A-0040;A-0037
+P-0060,Пелагія (дружина Теодора Крекоти),Pelahiia (wife of Teodor Krekota),Krekota,близько 1813,31.05.1867,"Стерв’яжик, двір № 5",,P-0059,P-0061;P-0063;P-0066,probable,A-0056;A-0040;A-0037
+P-0061,Крекота Михайло (нар. бл. 1843),Krekota Mykhailo (b. about 1843),Krekota,близько 1843,13.05.1909,"Стерв’яжик, двір № 5",P-0059;P-0060,P-0062,P-0074;P-0075;P-0083,probable,A-0040;A-0037
+P-0062,Крекота (Кореновська) Марія,Krekota (Korenovska) Mariia,Krekota,близько 1855,12.01.1905,"Стерв’яжик, двір № 5",,P-0061,P-0074;P-0075;P-0083,probable,A-0040;A-0037
+P-0063,Крекота Андрій (Стерв’яжик),Krekota Andrii (of Stervyazhyk),Krekota,26.05.1849,03.04.1913,"Стерв’яжик, двір № 5",P-0059;P-0060,P-0064,P-0065;P-0089,probable,A-0056;A-0040;A-0037
+P-0064,Крекота (Яворська) Марія,Krekota (Yavorska) Mariia,Krekota,близько 1846,16.02.1913,"Стерв’яжик, двір № 5",,P-0063,P-0065;P-0089,probable,A-0040;A-0037
+P-0065,Крекота Михайло (нар. 1883),Krekota Mykhailo (b. 1883),Krekota,15.04.1883,05.03.1885,"Стерв’яжик, двір № 5",P-0063;P-0064,,,probable,A-0040;A-0037
+P-0066,Крекота Анна (донька Теодора),Krekota Anna (daughter of Teodor),Krekota,близько 1838,,"Стерв’яжик, двір № 9",P-0059;P-0060,P-0117;P-0118,P-0067;P-0116,probable,A-0040;A-0037
+P-0067,Крекота Йосип (згад. 1893),Krekota Yosyp (recorded 1893),Krekota,01.10.1861,30.03.1919,"Стерв’яжик, двір № 9",P-0066,P-0068,P-0069;P-0078,probable,A-0040;A-0037
+P-0068,Крекота (Глинянська) Марія,Krekota (Hlynianska) Mariia,Krekota,близько 1867,05.04.1919,"Стерв’яжик, двір № 9",,P-0067,P-0069;P-0078,probable,A-0040;A-0037
+P-0069,Крекота Розалія (нар. 1893),Krekota Rozaliia (b. 1893),Krekota,24.04.1893,,"Стерв’яжик, двір № 9",P-0067;P-0068,,,probable,A-0040;A-0037;A-0066
+P-0070,Крекота Іван (Шеремета),Krekota Ivan (Sheremeta),Krekota,близько 1824,09.04.1884,"Стерв’яжик, двір № 16",P-0086;P-0087,P-0071,P-0072;P-0073,probable,A-0056;A-0040;A-0037
+P-0071,Крекота (Штинь) Катерина,Krekota (Shtyn) Kateryna,Krekota,близько 1822,03.06.1887,"Стерв’яжик, двір № 16",,P-0070,P-0072;P-0073,probable,A-0040;A-0037
+P-0072,Крекота Михайло (пом. 1873),Krekota Mykhailo (d. 1873),Krekota,близько 1862,24.05.1873,"Стерв’яжик, двір № 16",P-0070;P-0071,,,probable,A-0040;A-0037
+P-0073,Крекота Теодор (пом. 1873),Krekota Teodor (d. 1873),Krekota,26.05.1867,25.05.1873,"Стерв’яжик, двір № 16",P-0070;P-0071,,,probable,A-0056;A-0040;A-0037
+P-0074,Крекота Іван (нар. 1876),Krekota Ivan (b. 1876),Krekota,21.01.1876,31.10.1941,"Стерв’яжик, двір № 5",P-0061;P-0062,,,probable,A-0040;A-0037
+P-0075,Крекота Анна (нар. 1883),Krekota Anna (b. 1883),Krekota,22.12.1883,21.07.1890,"Стерв’яжик, двір № 5",P-0061;P-0062,,,probable,A-0040;A-0037
+P-0076,Крекота Іван (Іванишин),Krekota Ivan (Ivanyshyn),Krekota,близько 1756,,"Стерв’яжик, двір № 5",,P-0077,P-0059;P-0119;P-0135;P-0136,probable,A-0040;A-0050
+P-0077,Крекота (Кореновська) Єва,Krekota (Korenovska) Yeva,Krekota,близько 1790,14.08.1859,,,P-0076,P-0059;P-0119;P-0135,probable,A-0040
+P-0078,Крекота Микола (нар. 1885),Krekota Mykola (b. 1885),Krekota,20.12.1885,,"Стерв’яжик, двір № 9",P-0067;P-0068,P-0079,P-0007;P-0088;P-0143;P-0144;P-0146;P-0147,probable,A-0040;A-0051;A-0037;A-0071;A-0068;A-0069;A-0070;A-0066;A-0067
+P-0079,Крекота (Кореновська) Теодора,Krekota (Korenovska) Teodora,Krekota,13.03.1890,,"Стерв’яжик, двір № 9",P-0080;P-0081,P-0078,P-0007;P-0088;P-0143;P-0144;P-0146;P-0147,probable,A-0040;A-0051;A-0071;A-0068;A-0069;A-0070;A-0066;A-0067
+P-0080,Кореновський Василь (батько Теодори),Korenovskyi Vasyl (father of Teodora),Krekota,,,,,P-0081,P-0079,probable,A-0040
+P-0081,Кореновська Катерина (мати Теодори),Korenovska Kateryna (mother of Teodora),Krekota,,,,,P-0080,P-0079,probable,A-0040
+P-0083,Крекота Катерина (нар. 1879),Krekota Kateryna (b. 1879),Krekota,13.03.1879,,"Стерв’яжик, двір № 5",P-0061;P-0062,,P-0084,probable,A-0040
+P-0084,Крекота Теодозія (нар. 1900),Krekota Teodoziia (b. 1900),Krekota,03.07.1900,,"Стерв’яжик, двір № 5",P-0083,,P-0085,probable,A-0040
+P-0085,Крекота Йосафат (нар. 1925),Krekota Yosafat (b. 1925),Krekota,12.03.1925,,"Стерв’яжик, двір № 5",P-0084,,,probable,A-0040;A-0043
+P-0086,Крекота Стефан (Шеремета),Krekota Stefan (Sheremeta),Krekota,близько 1789,11.08.1851,"Стерв’яжик, двір № 16",P-0133;P-0134,P-0087,P-0070,probable,A-0040
+P-0087,Крекота (Шеремета) Гелена,Krekota (Sheremeta) Helena,Krekota,близько 1794,19.05.1848,"Стерв’яжик, двір № 16",,P-0086,P-0070,probable,A-0040
+P-0088,Крекота Василь Миколайович,Krekota Vasyl Mykolaiovych,Krekota,15.09.1919,,"Стерв’яжик, двір № 9",P-0078;P-0079,P-0150,P-0151,probable,A-0015;A-0040;A-0069;A-0072;A-0041
+P-0089,Крекота Василь (нар. 1877),Krekota Vasyl (b. 1877),USA,15.12.1877,04.04.1946,"Стерв’яжик, двір № 13",P-0063;P-0064,P-0090,P-0091;P-0097;P-0098;P-0102;P-0106;P-0111;P-0112;P-0113,probable,A-0040;A-0044;A-0048;A-0049;A-0047;A-0053;A-0045
+P-0090,Крекота (Кореновська) Катерина,Krekota (Korenovska) Kateryna,USA,близько 1882,,"Стерв’яжик, двір № 13",,P-0089,P-0091;P-0097;P-0098;P-0102;P-0106;P-0111;P-0112;P-0113,probable,A-0040;A-0044;A-0049;A-0047;A-0053
+P-0091,Крекота Пітер (нар. 1925),Krekota Piter (b. 1925),USA,06.08.1925,15.12.2003,"Єйтсборо, Пенсильванія, США",P-0089;P-0090,P-0115,,probable,A-0044;A-0053;A-0054
+P-0092,Крекота Іван (Устрики-Долішні),Krekota Ivan (of Ustrzyki Dolne),Krekota,близько 1837,17.02.1912,"Устрики-Долішні, дім № 54",P-0119,P-0093,P-0094,probable,A-0040;A-0051
+P-0093,Крекота (Баран) Катерина,Krekota (Baran) Kateryna,Krekota,близько 1846,25.05.1879,"Устрики-Долішні, дім № 54",,P-0092,P-0094,probable,A-0040;A-0051;A-0037
+P-0094,Крекота Василь (нар. 1872),Krekota Vasyl (b. 1872),Krekota,19.10.1872,16.06.1944,"Устрики-Долішні, дім № 54",P-0092;P-0093,P-0095,P-0096;P-0126;P-0127;P-0130;P-0132,probable,A-0040;A-0044;A-0055
+P-0095,Крекота (Хлиста) Анна,Krekota (Khlysta) Anna,Krekota,близько 1878,05.01.1923,"Устрики-Долішні, дім № 54",,P-0094,P-0096;P-0126;P-0127;P-0130;P-0132,probable,A-0040;A-0044;A-0055
+P-0096,Купчак (Крекота) Марія (нар. 1913),Kupchak (Krekota) Mariia (b. 1913),USA,04.05.1913,04.07.1989,"Устрики-Долішні, дім № 54",P-0094;P-0095,,,probable,A-0040;A-0044
+P-0097,Сігал (Крекота) Анна (нар. 1903),Sihal (Krekota) Anna (b. 1903),USA,05.12.1903,,"Стерв’яжик, двір № 13",P-0089;P-0090,P-0125,P-0123;P-0124,probable,A-0040;A-0044;A-0049;A-0053;A-0046;A-0054
+P-0098,Крекота Майк (нар. 1914),Krekota Maik (b. 1914),USA,13.10.1914,06.04.1987,"Єйтсборо, Пенсильванія, США",P-0089;P-0090,P-0099,P-0100;P-0101,probable,A-0044;A-0053;A-0046;A-0054
+P-0099,Крекота (Русніца) Мері,Krekota (Rusnica) Meri,USA,15.04.1917,17.08.2011,"Єйтсборо, Пенсильванія, США",,P-0098,P-0100;P-0101,probable,A-0044;A-0046
+P-0100,Крекота Майкл (нар. 1939),Krekota Maikl (b. 1939),USA,20.07.1939,14.04.2009,"Нумін, Пенсильванія, США",P-0098;P-0099,,,probable,A-0044;A-0046
+P-0101,Крекота Ненсі Джин (нар. бл. 1946),Krekota Nensi Dzhyn (b. about 1946),USA,близько 1946,,"Єйтсборо, Пенсильванія, США",P-0098;P-0099,,,probable,A-0046
+P-0102,Крекота Джон (нар. 1917),Krekota Dzhon (b. 1917),USA,01.03.1917,30.01.1984,"Єйтсборо, Пенсильванія, США",P-0089;P-0090,P-0103,P-0104;P-0105,probable,A-0044;A-0053;A-0046;A-0054
+P-0103,Крекота (О’Салліван) Кетрін,Krekota (O’Sullivan) Ketrin,USA,03.06.1921,23.10.1997,Ірландія,,P-0102,P-0104;P-0105,probable,A-0044;A-0046;A-0054
+P-0104,Крекота Кетрін Дж. (нар. бл. 1947),Krekota Ketrin Dzh. (b. about 1947),USA,близько 1947,,"Єйтсборо, Пенсильванія, США",P-0102;P-0103,,,probable,A-0046
+P-0105,Крекота Джон М. (нар. 1948),Krekota Dzhon M. (b. 1948),USA,21.10.1948,25.05.2000,"Єйтсборо, Пенсильванія, США",P-0102;P-0103,,,probable,A-0046;A-0054
+P-0106,Крекота Стів (нар. 1918),Krekota Stiv (b. 1918),USA,04.12.1918,26.11.1972,"Єйтсборо, Пенсильванія, США",P-0089;P-0090,P-0107,P-0108;P-0109;P-0120;P-0121,probable,A-0044;A-0053;A-0046;A-0054
+P-0107,Крекота (Гірт) Гелен,Krekota (Hirth) Helen,USA,15.07.1922,08.03.1988,"Рейнолдсвілл, Пенсильванія, США",,P-0106,P-0108;P-0109;P-0120;P-0121,probable,A-0044;A-0046;A-0054
+P-0108,Крекота Джон (нар. бл. 1944),Krekota Dzhon (b. about 1944),USA,близько 1944,,"Рурал-Веллі, Пенсильванія, США",P-0106;P-0107,,P-0110,probable,A-0046
+P-0109,Крекота Вільям (нар. бл. 1947),Krekota Viliam (b. about 1947),USA,близько 1947,,"Рурал-Веллі, Пенсильванія, США",P-0106;P-0107,,,probable,A-0046
+P-0110,Крекота Даррін (нар. 1973),Krekota Darrin (b. 1973),USA,04.02.1973,06.10.2020,"Кіттаннінг, Пенсильванія, США",P-0108,,,probable,A-0046
+P-0111,Крекота Мері (нар. бл. 1921),Krekota Meri (b. about 1921),USA,близько 1921,,"Єйтсборо, Пенсильванія, США",P-0089;P-0090,,,probable,A-0053;A-0046
+P-0112,Крекота Чарльз (нар. 1922),Krekota Charlz (b. 1922),USA,15.11.1922,12.11.1969,"Єйтсборо, Пенсильванія, США",P-0089;P-0090,P-0122,,probable,A-0044;A-0053;A-0046;A-0054
+P-0113,Крекота Джулія (нар. 1927),Krekota Dzhuliia (b. 1927),USA,17.06.1927,27.01.2003,"Єйтсборо, Пенсильванія, США",P-0089;P-0090,,,probable,A-0044;A-0053;A-0046;A-0054
+P-0115,Крекота Бетті (дружина Пітера),Krekota Betti (wife of Peter),USA,близько 1930,,,,P-0091,,probable,A-0044;A-0046
+P-0116,Крекота Агафія (нар. 1864),Krekota Ahafiia (b. 1864),Krekota,16.02.1864,24.03.1864,"Стерв’яжик, двір № 5",P-0066,,,probable,A-0056;A-0040
+P-0117,Риштун Андрій (чоловік Анни),Ryshtun Andrii (husband of Anna),Krekota,близько 1844,,"Стерв’яжик, двір № 9",,P-0066,,probable,A-0040
+P-0118,Риштун Дмитро (чоловік Анни),Ryshtun Dmytro (husband of Anna),Krekota,близько 1849,,"Стерв’яжик, двір № 9",,P-0066,,probable,A-0040;A-0037
+P-0119,Крекота Пелагія (донька Івана),Krekota Pelahiia (daughter of Ivan),Krekota,,,Стерв’яжик,P-0076;P-0077,,P-0092,probable,A-0040;A-0051
+P-0120,Крекота Ларрі (нар. 1953),Krekota Larri (b. 1953),USA,11.09.1953,24.06.1997,"Єйтсборо, Пенсильванія, США",P-0106;P-0107,,,probable,A-0054
+P-0121,Крекота Стівен Річард (нар. 1957),Krekota Stiven Richard (b. 1957),USA,13.06.1957,24.06.2018,"Кіттаннінг, Пенсильванія, США",P-0106;P-0107,,,probable,A-0054
+P-0122,Крекота (Словінскі) Ліліан,Krekota (Slovinsky) Lilian,USA,05.11.1929,27.05.1997,"Сагамор, Пенсильванія, США",,P-0112,,probable,A-0054
+P-0123,Сігал Джон (нар. бл. 1929),Sihal Dzhon (b. about 1929),USA,близько 1929,,"Пенсильванія, США",P-0097;P-0125,,,probable,A-0054
+P-0124,Сігал Ендрю (нар. бл. 1930),Sihal Endriu (b. about 1930),USA,близько 1930,,"Пенсильванія, США",P-0097;P-0125,,,probable,A-0054
+P-0125,Сігал Енді (чоловік Анни),Sihal Endi (husband of Anna),USA,,,,,P-0097,P-0123;P-0124,probable,A-0044;A-0054
+P-0126,Крекота Іван (нар. 1902),Krekota Ivan (b. 1902),Krekota,11.03.1902,30.08.1903,"Устрики-Долішні, дім № 54",P-0094;P-0095,,,probable,A-0040
+P-0127,Крекота Іван (нар. 1905),Krekota Ivan (b. 1905),Krekota,22.06.1905,,"Устрики-Долішні, дім № 54",P-0094;P-0095,P-0128,P-0129,probable,A-0040
+P-0128,Крекота (Гентош) Марія,Krekota (Hentosh) Mariia,Krekota,07.08.1907,,Устрики-Долішні,,P-0127,P-0129,probable,A-0040
+P-0129,Крекота Євгенія (нар. бл. 1931),Krekota Yevheniia (b. about 1931),Krekota,близько 1931,28.08.1934,"Устрики-Долішні, дім № 54",P-0127;P-0128,,,probable,A-0040;A-0032
+P-0130,Хлиста (Крекота) Анастасія (нар. 1907),Khlysta (Krekota) Anastasiia (b. 1907),Krekota,26.09.1907,,"Устрики-Долішні, дім № 54",P-0094;P-0095,P-0131,,probable,A-0040
+P-0131,Хлиста Василь (чоловік Анастасії),Khlysta Vasyl (husband of Anastasiia),Krekota,22.03.1903,,Устрики-Долішні,,P-0130,,probable,A-0040
+P-0132,Крекота Катерина (нар. 1920),Krekota Kateryna (b. 1920),Krekota,30.04.1920,,"Устрики-Долішні, дім № 54",P-0094;P-0095,,,probable,A-0040
+P-0133,Крекота Петро (двір № 2),Krekota Petro (house 2),Krekota,,,"Стерв’яжик, двір № 2",,P-0134,P-0086,probable,A-0040;A-0051
+P-0134,Катерина (дружина Петра Крекоти),Kateryna (wife of Petro Krekota),Krekota,,,"Стерв’яжик, двір № 2",,P-0133,P-0086,probable,A-0056;A-0040
+P-0135,Крекота Іван (нар. бл. 1822),Krekota Ivan (b. about 1822),Krekota,близько 1822,22.01.1879,"Стерв’яжик, двір № 36",P-0076;P-0077,,,probable,A-0040;A-0051;A-0037
+P-0136,Крекота Василь (нар. бл. 1826),Krekota Vasyl (b. about 1826),Krekota,близько 1826,19.11.1903,"Стерв’яжик, двір № 36",P-0076,,,probable,A-0040;A-0051
+P-0137,Марущак Марія Хомівна,Marushchak Mariia Khomivna,Taraniuk-Marushchak,,,,P-0139,P-0031,P-0022,probable,A-0059;A-0058
+P-0138,Марущак Григорій Степанович,Marushchak Hryhorii Stepanovych,Taraniuk-Marushchak,бл. 1807,,с. Брилівка Таращанського повіту Київської губернії,P-0141;P-0142,P-0140,P-0031,probable,A-0065;A-0063;A-0064;A-0058
+P-0139,Хома (батько Марії Хомівни),Khoma (batko Marii Khomivny),Taraniuk-Marushchak,,,,,,P-0137,probable,A-0058
+P-0140,Марущак Катерина Яківна,Marushchak Kateryna Yakivna,Taraniuk-Marushchak,бл. 1814,,с. Брилівка Таращанського повіту Київської губернії,,P-0138,P-0031,probable,A-0065;A-0063;A-0064
+P-0141,Марущак Степан,Marushchak Stepan,Taraniuk-Marushchak,,,,,P-0142,P-0138,probable,A-0064
+P-0142,Марущак Марія (мати Григорія),Marushchak Mariia (maty Hryhoriia),Taraniuk-Marushchak,бл. 1770,,с. Брилівка Таращанського повіту Київської губернії,,P-0141,P-0138,possible,A-0065
+P-0143,Крекота Михайло Миколайович,Krekota Mykhailo Mykolaiovych,Krekota,13.11.1912,,"Стерв’яжик, двір № 9",P-0078;P-0079,,,probable,A-0015;A-0040;A-0068
+P-0144,Крекота Микола Миколайович,Krekota Mykola Mykolaiovych,Krekota,09.06.1933,,"Стерв’яжик, двір № 9",P-0078;P-0079,,,probable,A-0015;A-0067
+P-0146,Крекота Марія Миколаївна,Krekota Mariia Mykolaivna,Krekota,10.04.1922,,"Стерв’яжик, двір № 9",P-0078;P-0079,,,probable,A-0015;A-0040;A-0070;A-0073
+P-0147,Крекота Катерина Миколаївна,Krekota Kateryna Mykolaivna,Krekota,10.05.1927,,"Стерв’яжик, двір № 9",P-0078;P-0079,,,probable,A-0015;A-0066
+P-0148,Заграничний Василь,Zahranychnyi Vasyl,Zahranychnyi,,,,,,P-0058,possible,A-0015
+P-0149,Аврам (батько Марії Аврамівни),Avram (batko Marii Avramivny),Zahranychnyi,,,,,,P-0057,possible,A-0015
+P-0150,Крекота (Козопас) Анна Михайлівна,Krekota (Kozopas) Anna Mykhailivna,Krekota,05.10.1922,,"с. Лодина, двір № 50",,P-0088,P-0151,proven,A-0040;A-0072;A-0073;A-0041;A-0074
+P-0151,Крекота Марія Василівна,Krekota Mariia Vasylivna,Krekota,07.01.1942,,"Стерв’яжик, двір № 9",P-0088;P-0150,,,proven,A-0073
